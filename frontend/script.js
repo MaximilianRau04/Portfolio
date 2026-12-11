@@ -15,6 +15,14 @@ const t = {
     "about.title": "Who I Am",
     "experience.label": "02 - Experience",
     "experience.title": "Journey",
+    "exp.ase.title": "Student Assistant",
+    "exp.ase.org": "University of Stuttgart",
+    "exp.ase.desc":
+      "Grading and reviewing exercise submissions for the Advanced Software Engineering module.",
+    "exp.sqa.title": "Student Assistant",
+    "exp.sqa.org": "SQA, University of Stuttgart",
+    "exp.sqa.desc":
+      "Building a RAG-based chatbot that answers students' questions about their studies, with source citations and an admin panel. All AI inference runs locally via Ollama, GDPR-compliant.",
     "exp.hiwi.title": "Student Research Assistant",
     "exp.hiwi.org": "ISW, University of Stuttgart",
     "exp.hiwi.desc":
@@ -95,6 +103,14 @@ const t = {
     "about.title": "Wer ich bin",
     "experience.label": "02 - Werdegang",
     "experience.title": "Mein Weg",
+    "exp.ase.title": "Studentische Hilfskraft",
+    "exp.ase.org": "Universität Stuttgart",
+    "exp.ase.desc":
+      "Korrektur und Bewertung von Übungsabgaben im Modul Advanced Software Engineering.",
+    "exp.sqa.title": "Studentische Hilfskraft",
+    "exp.sqa.org": "SQA, Universität Stuttgart",
+    "exp.sqa.desc":
+      "Entwicklung eines RAG-basierten Chatbots, der Studierenden Fragen rund ums Studium beantwortet, inklusive Quellenangaben und Admin-Panel. Die gesamte KI-Inferenz läuft DSGVO-konform lokal über Ollama.",
     "exp.hiwi.title": "Studentische Hilfskraft",
     "exp.hiwi.org": "ISW, Universität Stuttgart",
     "exp.hiwi.desc":
